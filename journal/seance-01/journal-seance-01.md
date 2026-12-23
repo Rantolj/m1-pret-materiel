@@ -50,7 +50,7 @@ Une ligne par étape, remplie pendant le travail.
 
 **Partie 4 : à quelle largeur la navigation se replie-t-elle ? Quelle classe commande ce seuil ?**
 
-> Réponse :
+> Réponse : la navigation se replie lorsque la largeur de l'ecran est inférieure à 768 pixels, la classe qui 'navbar-expand-md' commande ce seuil.
 
 ---
 
@@ -80,31 +80,54 @@ Un bloc par échange. Si aucune IA n'est utilisée, écrivez « aucun usage » e
 
 *(Dupliquez le bloc autant de fois que nécessaire.)*
 
+### Echange n° 1
+
+- **Partie / niveau** : Partie 1, niveau 1.
+- **Essai seul avant le prompt** (duree, resultat) : Environ [12min] . Creation de la structure HTML de la page liste.
+- **Prompt envoye** : Verification de la structure semantique de ma page HTML a partir d'une capture du code.
+- **Reponse retenue** (resume) : Utiliser header et main pour structurer la page et reserver thead et tbody au tableau.
+- **Reponse rejetee ou modifiee**, avec la raison : Correction des balises HTML utilisees incorrectement.
+- **Verification effectuee** (documentation, test dans le navigateur, validateur) : Ouverture de la page dans le navigateur et verification de la structure HTML avec le validateur W3C.
+- **Apprentissage** (une phrase, avec vos mots) : Chaque balise HTML semantique possede un role specifique.
+
+### Echange n° 2
+
+- **Partie / niveau** : Partie 5, niveau 2.
+- **Essai seul avant le prompt** : Environ [15min] . Construction de la structure de la page detail.
+- **Prompt envoye** : Aide a la construction du contenu de la page detail avec Bootstrap.
+- **Reponse retenue** : Exemple utilisant les composants card, card-body, badge et list-group.
+- **Reponse rejetee ou modifiee** : Adaptation du contenu propose pour conserver la structure et la navigation communes aux autres pages.
+- **Verification effectuee** : Test de l'affichage des informations, de l'historique des prets et des liens vers la liste et le formulaire.
+- **Apprentissage** : Bootstrap permet de construire des interfaces structurees avec des composants predefinis.
+
+### Echange n° 3
+
+- **Partie / niveau** : Partie 6, niveau 3.
+- **Essai seul avant le prompt** : Environ [10min] . Recherche d'une methode simple pour personnaliser les couleurs de Bootstrap.
+- **Prompt envoye** : Simplifier la personnalisation des couleurs Bootstrap avec les variables CSS.
+- **Reponse retenue** : Utilisation de :root, --bs-primary et --bs-primary-rgb pour personnaliser les couleurs.
+- **Reponse rejetee ou modifiee** : Simplification de la premiere proposition CSS pour reduire le nombre de regles.
+- **Verification effectuee** : Actualisation des trois pages dans le navigateur pour verifier les couleurs de l'IT University et le chargement du fichier style.css.
+- **Apprentissage** : Les variables CSS permettent de centraliser les couleurs et de faciliter la maintenance.
+
+
 ---
 
 ## 4. Erreurs et corrections
 
-| Symptôme ou message | Cause trouvée | Correction | Comment l'éviter |
+| Symptome ou message | Cause trouvee | Correction | Comment l'eviter |
 |---|---|---|---|
-| | | | |
+| Commande touch non reconnue | Utilisation de PowerShell sous Windows | Utilisation de New-Item | Adapter les commandes au terminal utilise |
+| Remote origin already exists | Le depot distant etait deja configure | Utilisation de git remote set-url origin | Verifier les depots distants avec git remote -v |
+| Repository not found | Adresse du depot distant incorrecte ou depot inaccessible | Correction de l'adresse GitHub et verification du depot | Copier directement l'URL depuis GitHub |
+| Mauvaise structure HTML | Confusion entre header et thead | Remplacement de thead par header hors du tableau | Respecter le role des balises semantiques |
+| Mauvaise structure du contenu principal | Confusion entre main et tbody | Remplacement de tbody par main hors du tableau | Respecter la structure semantique HTML |
 
 ---
 
-## 5. Défi de niveau 3 (si réalisé)
+## 5. Defi de niveau 3 (si realise)
 
-- **Défi choisi** (A, B, C ou D) :
-- **Démarche suivie** :
-- **Résultat** (captures dans `journal/seance-01/captures/`) :
-- **Limites constatées** :
 
-Pour le défi C (Tailwind), complétez la comparaison :
-
-| Critère | Bootstrap | Tailwind |
-|---|---|---|
-| Nombre de classes sur la page liste | | |
-| Lisibilité du HTML | | |
-| Rapidité pour obtenir un premier résultat | | |
-| Liberté de personnalisation | | |
 
 ---
 
