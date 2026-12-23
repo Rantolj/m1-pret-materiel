@@ -145,55 +145,59 @@ Pour le defi C (Tailwind), completez la comparaison :
 
 **1. Quatre balises sémantiques de structure et leur rôle**
 
-> 
+> - header : en-tete de la page.
+- nav : navigation.
+- main : contenu principal.
+- footer : pied de page.
 
 **2. Pourquoi associer `label` et champ avec `for` et `id` ?**
 
-> 
+> L'attribut for du label correspond a l'identifiant id du champ. Cette association facilite la selection du champ et ameliore l'accessibilite.
 
 **3. Effet de `col-md-6` à 500 px, puis à 900 px**
 
-> 
+> - A 500 px : pleine largeur dans une grille Bootstrap standard.
+- A 900 px : 50 % de la largeur.
 
 **4. Différence entre `container` et `container-fluid`**
 
-> 
+> container possede une largeur maximale qui varie selon la taille de l'ecran. container-fluid occupe toute la largeur disponible.
 
 **5. Priorité entre `style.css` et Bootstrap pour une même propriété**
 
-> 
+> Si les selecteurs ont la meme specificite et la meme importance, style.css est prioritaire lorsqu'il est charge apres Bootstrap.
 
 **6. Intérêt et coût d'un framework CSS**
 
-> 
+> Un framework CSS permet de gagner du temps grace aux composants reutilisables et facilite la creation d'interfaces responsive. Ses inconvenients sont le poids supplementaire, l'apprentissage des classes et certaines contraintes de personnalisation.
 
 ---
 
 ## 7. Bilan
 
-- **Une notion maintenant claire** :
-- **Une notion encore floue** :
-- **Une ligne de code que je ne saurais pas expliquer** (fichier, ligne) :
-- **Part du travail assistée par l'IA** (estimation en %) :
-- **Question à poser en début de séance 2** :
+- **Une notion maintenant claire** :  Utilisation de la grille responsive et des composants Bootstrap.
+- **Une notion encore floue** : Personnalisation avancee des variables CSS de Bootstrap.
+- **Une ligne de code que je ne saurais pas expliquer** (fichier, ligne) :L'utilisation de la variable --bs-primary-rgb dans css/style.css reste a approfondir, notamment son fonctionnement interne dans Bootstrap.
+- **Part du travail assistée par l'IA** (estimation en %) : 50% principalement pour la correction des erreurs HTML, la configuration Git et l'utilisation des composants Bootstrap.
+- **Question à poser en début de séance 2** : Comment recuperer les donnees du formulaire avec PHP et les enregistrer dans SQLite ?
 
 ### Niveau perçu après la séance
 
 | Compétence | 1 | 2 | 3 | 4 |
 |---|---|---|---|---|
-| Structure d'une page HTML | ☐ | ☐ | ☐ | ☐ |
-| Formulaire HTML | ☐ | ☐ | ☐ | ☐ |
-| CSS (sélecteurs, boîte, priorité) | ☐ | ☐ | ☐ | ☐ |
-| Grille Bootstrap | ☐ | ☐ | ☐ | ☐ |
-| Tests responsive | ☐ | ☐ | ☐ | ☐ |
+| Structure d'une page HTML | ☐ | ☐ | ☐x | ☐ |
+| Formulaire HTML | ☐ | ☐ | ☐x | ☐ |
+| CSS (sélecteurs, boîte, priorité) | ☐ | ☐ | ☐x | ☐ |
+| Grille Bootstrap | ☐ | ☐ | ☐x | ☐ |
+| Tests responsive | ☐ | ☐ | ☐x | ☐ |
 
 ---
 
 ## 8. Liste de contrôle avant rendu
 
-- [ ] Pages validées sans erreur
-- [ ] Numéro ETU renseigné en tête de journal
-- [ ] Journal placé dans `journal/seance-01/` du dépôt public
-- [ ] Captures à 360, 768 et 1280 px dans `journal/seance-01/captures/`
+- [x ] Pages validées sans erreur
+- [x ] Numéro ETU renseigné en tête de journal
+- [x ] Journal placé dans `journal/seance-01/` du dépôt public
+- [x ] Captures à 360, 768 et 1280 px dans `journal/seance-01/captures/`
 - [ ] Sources placées dans `seance-01/`, commits poussés
 - [ ] Tag `seance-01` créé et poussé
