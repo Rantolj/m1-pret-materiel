@@ -1,3 +1,15 @@
 :root {
-    --bs-primary: 
+    --bs-primary: #222E76;
+    --bs-primary-rgb: 34, 46, 118;
+    --itu-green: #76B729;
+}
+
+.navbar {
+    border-bottom: 3px solid var(--itu-green);
+}
+.btn-primary {
+    --bs-btn-bg: #222E76;
+    --bs-btn-border-color: #222E76;
+    --bs-btn-hover-bg: #192258;
+    --bs-btn-hover-border-color: #192258;
 }

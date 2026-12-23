@@ -121,15 +121,25 @@ Un bloc par échange. Si aucune IA n'est utilisée, écrivez « aucun usage » e
 | Remote origin already exists | Le depot distant etait deja configure | Utilisation de git remote set-url origin | Verifier les depots distants avec git remote -v |
 | Repository not found | Adresse du depot distant incorrecte ou depot inaccessible | Correction de l'adresse GitHub et verification du depot | Copier directement l'URL depuis GitHub |
 | Mauvaise structure HTML | Confusion entre header et thead | Remplacement de thead par header hors du tableau | Respecter le role des balises semantiques |
-| Mauvaise structure du contenu principal | Confusion entre main et tbody | Remplacement de tbody par main hors du tableau | Respecter la structure semantique HTML |
-
----
 
 ## 5. Defi de niveau 3 (si realise)
 
+- **Defi choisi** (A, B, C ou D) : B - Charte ITU.
 
+- **Demarche suivie** : Personnalisation des couleurs de Bootstrap dans le fichier css/style.css en utilisant les variables CSS et les couleurs officielles de l'IT University.
 
----
+- **Resultat** (captures dans `journal/seance-01/captures/`) : Barre de navigation personnalisee avec la couleur bleue #222E76 et une bordure verte #76B729.
+
+- **Limites constatees** : Certaines couleurs des composants Bootstrap necessitent la modification de variables CSS supplementaires.
+
+Pour le defi C (Tailwind), completez la comparaison :
+
+| Critere | Bootstrap | Tailwind |
+|---|---|---|
+| Nombre de classes sur la page liste | Non applicable | Non applicable |
+| Lisibilite du HTML | Non applicable | Non applicable |
+| Rapidite pour obtenir un premier resultat | Non applicable | Non applicable |
+| Liberte de personnalisation | Non applicable | Non applicable |
 
 ## 6. Auto-évaluation finale (sans IA, de mémoire)
 
